@@ -1,0 +1,73 @@
+name: "New plugin idea | اقتراح إضافة جديدة"
+description: "Propose a useful, free Orca plugin for the developer community."
+title: "[Plugin idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        DXBMARK LLC welcomes proposals in Arabic and English. Check existing ideas and the [Orca policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md). Do not share secrets or private project information. Submission does not guarantee implementation.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Developer problem | مشكلة المطور
+      description: Who benefits, and what is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed plugin and workflow | الإضافة وسير العمل المقترح
+      description: Describe how it would work and give an example.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target platforms | المنصات المقترحة
+      multiple: true
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Mobile / Web (requires upstream feasibility)
+        - Other / Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: Permissions and data | الصلاحيات والبيانات
+      description: What access, APIs or user data would be needed? State if none or unknown.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria | معايير القبول
+      description: What would demonstrate that the plugin works and is useful?
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Alternatives and examples | البدائل والأمثلة
+      description: Optional links, existing tools, sketches or redacted screenshots.
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Public contributor credit | ذكر اسم المساهم
+      options:
+        - Yes, credit my public GitHub handle if shipped
+        - No, do not list me in release acknowledgements
+        - Ask me before publication
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist | التحقق
+      options:
+        - label: I searched existing ideas and removed sensitive information. راجعت الاقتراحات السابقة وحذفت البيانات الحساسة.
+          required: true
+        - label: My proposal is intended to comply with Orca policy and uses material I can share.
+          required: true
