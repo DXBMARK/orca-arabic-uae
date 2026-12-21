@@ -1,0 +1,75 @@
+name: "Translation feedback | ملاحظات الترجمة"
+description: "Report missing Arabic, incorrect wording or RTL display issues."
+title: "[Arabic] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكراً لمساهمتك! Arabic and English are welcome. Please search existing issues. Do not include credentials, private workspace data or security vulnerabilities in this public report.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Report type | نوع البلاغ
+      options:
+        - Missing translation | نص غير مترجم
+        - Incorrect translation | ترجمة غير دقيقة
+        - Terminology consistency | توحيد المصطلحات
+        - RTL or display | اتجاه النص أو العرض
+        - Other translation feedback | ملاحظة أخرى
+    validations:
+      required: true
+  - type: input
+    id: orca
+    attributes:
+      label: Orca version | إصدار Orca
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Language pack version | إصدار الإضافة
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform | المنصة
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - iOS / Android (mobile companion)
+        - Other / Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: screen
+    attributes:
+      label: Screen or steps | الشاشة أو الخطوات
+      description: Where does it occur? أين يظهر النص؟
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Original and displayed text | النص الأصلي والحالي
+      description: Include the English source, Arabic shown, and key if known. State if the Arabic is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Arabic | الترجمة المقترحة
+      description: Optional suggested wording and context.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots | لقطات الشاشة
+      description: Optional. Remove personal information and secrets.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist | التحقق
+      options:
+        - label: I checked existing issues and removed sensitive data. راجعت البلاغات السابقة وحذفت البيانات الحساسة.
+          required: true
