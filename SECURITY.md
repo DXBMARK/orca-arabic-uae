@@ -4,7 +4,7 @@ DXBMARK maintains a content-only Arabic language pack for Orca. It contains no e
 
 ## Supported versions
 
-Security fixes target the latest published stable language pack. At the time of writing this is v0.1.2, requiring Orca 1.4.313 or later.
+Security fixes target the latest published stable language pack. This release requires Orca 1.4.313 or later.
 
 ## Report privately
 

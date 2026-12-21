@@ -1,8 +1,17 @@
 # Changelog
 
-## Unreleased (repository documentation only) | توثيق المستودع
+## v0.1.3
 
-- Documented verified catalogue counts, platform evidence, and distinction between desktop and mobile.
+- Added all 437 missing eligible desktop source keys from the audited main snapshot (358 also needed for Orca 1.4.316).
+- Added 96 Arabic plural variants across 24 new message families; reviewed 19 changed source strings.
+- 28,628 non-empty catalogue entries; 100% eligible key presence against Orca 1.4.316 (26,129/26,129) and main snapshot 60a88cfe (26,200/26,200).
+- Zero protected string overrides; strict source validation and Linux x64 CLI validation passed. No architecture-specific code or additional access.
+- Desktop targets: macOS, Windows and Linux (x64 and ARM64); native GUI/RTL acceptance on every architecture remains unverified.
+- إضافة 437 مفتاحاً و96 صيغة جمع، وتحديث 19 نصاً؛ مجموع المدخلات 28,628 وتغطية المفاتيح المتاحة 100% في المصدرين المفحوصين. لم تُعتمد جميع الواجهات بصرياً.
+
+### Repository documentation | توثيق المستودع
+
+- Documented verified catalogue counts, supported desktop platforms and architectures.
 - Expanded the community to welcome useful plugin proposals, contributor recognition, and bilingual feedback.
 - Added publisher contact and clarified independence from Orca.
 - No change to the published v0.1.2 tag, catalogue, or manifest.

@@ -10,7 +10,7 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 |---|---|
 | Language in Orca | العربية / Arabic |
 | Locale | `ar` (catalogue: `ar-AE.json`) |
-| Version | v0.1.2 |
+| Version | v0.1.3 |
 | Minimum Orca version | 1.4.313 |
 | Access | Content only, no executable code |
 | Licence | MIT |
@@ -19,38 +19,37 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 
 - Arabic interface strings for the supported Orca translation catalogue, including AI agents, bots, workspace settings, Git, SSH, chat and orchestration.
 - Developer-focused terminology, with GitHub pull requests distinguished from GitLab merge requests.
-- Arabic plural forms for 560 message families, with technical identifiers and placeholders preserved.
+- Arabic plural forms for 584 message families, with technical identifiers and placeholders preserved.
 - No executable code, network requests, telemetry or additional permissions.
 
-The translation is aligned with the Orca 1.4.313 English catalogue. Orca-protected strings, including three newly protected entries excluded in v0.1.1, remain under the host application's control. Orca also controls layout and bidirectional rendering. Full desktop RTL visual acceptance and complete coverage of newer releases have not been independently established.
+The catalogue targets Orca 1.4.316 and the upstream main snapshot dated 21 December 2026. The minimum version remains 1.4.313. Orca-protected strings remain controlled by the host. Orca also controls layout, font selection and bidirectional rendering.
 
 ## Verified catalogue coverage
 
-| Metric | v0.1.2, Orca 1.4.313 baseline |
-|---|---:|
-| English source string keys | 28,756 |
-| Host-protected keys at baseline | 2,898 |
-| Eligible source keys at baseline | 25,858 |
-| Matching source keys supplied | 25,855 |
-| Eligible key coverage (rounded) | 99.99% |
-| Additional Arabic plural forms (560 families × 4) | 2,240 |
-| Total non-empty pack entries | 28,095 |
+| Metric | Orca 1.4.316 stable | Upstream main (60a88cfe) |
+|---|---:|---:|
+| English source keys | 29,039 | 29,111 |
+| Protected keys | 2,910 | 2,911 |
+| Eligible keys | 26,129 | 26,200 |
+| Eligible keys present | 26,129 | 26,200 |
+| Eligible key coverage | 100% | 100% |
+| Protected keys included | 0 | 0 |
 
-These are JSON string paths, not word counts or a guarantee of every visible screen. Three baseline-eligible keys were deliberately excluded in v0.1.1 because newer Orca rules protect them. Technical names and identifiers can remain in English. Orca's integer coverage display may round down to 99%. A comparison with the upstream main snapshot on 21 December 2026 (commit `60a88cfe`) found 29,111 English desktop keys; 25,763 of 26,200 eligible keys match (98.33%) using that snapshot's protection rules. This is a development snapshot comparison, not a new release or full UI test.
+The v0.1.3 pack contains **28,628 non-empty entries**, including 437 added source keys and 96 additional Arabic plural variants (24 new families, 584 total families). We updated 19 existing strings for source changes. Previously included legacy keys remain for backwards compatibility. These counts measure key presence, not word count, linguistic perfection or every visible surface. Commands, product names and identifiers can remain unchanged. Full RTL visual acceptance remains an upstream layout and device-level test responsibility.
 
-[English source baseline](https://github.com/stablyai/orca/blob/v1.4.313/src/renderer/src/i18n/locales/en.json) · [Orca listing policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md)
+[Stable English catalogue](https://github.com/stablyai/orca/blob/v1.4.316/src/renderer/src/i18n/locales/en.json) · [Development snapshot](https://github.com/stablyai/orca/tree/60a88cfe88fa86f199502d124cac145da1f74966) · [Orca policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md)
 
-## Platform compatibility
+## Supported desktop platforms
 
-| Platform | Status |
+| Platform | Architectures |
 |---|---|
-| macOS (Apple Silicon / Intel) | Desktop pack supported; Arabic screens demonstrated on macOS with Orca 1.4.316. Both architectures not individually tested. |
-| Windows (x64 / ARM64) | Shared desktop catalogue; expected compatible, GUI acceptance not verified. |
-| Linux (x64 / ARM64) | Shared desktop catalogue; expected compatible, GUI acceptance not verified. |
-| iOS / Android | Not supported by this desktop pack. Native mobile has a separate bundled language catalogue. |
-| Web / remote server | No separate web or server localisation claimed. Remote workspaces do not install a mobile pack. |
+| macOS | x64 (Intel), ARM64 (Apple Silicon) |
+| Windows | x64, ARM64 |
+| Linux | x64, ARM64 |
 
-[Orca platform downloads](https://orca.dev/download) · [Mobile companion](https://orca.dev/docs/mobile)
+Orca 1.4.313 or later. The same data-only catalogue targets all six desktop architectures. Source validation passed; the official CLI validator passed on Linux x64. Native GUI and full RTL acceptance on all targets have not been verified.
+
+[Orca downloads](https://orca.dev/download)
 
 ## Install
 
