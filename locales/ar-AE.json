@@ -3906,9 +3906,7 @@
           "copy": "نسخ التعليقات التوضيحية"
         },
         "CheckRunCopyButton": {
-          "copied": "تم النسخ",
-          "empty": "لا يوجد ما يمكن نسخه",
-          "failed": "تعذر النسخ"
+          "empty": "لا يوجد ما يمكن نسخه"
         },
         "CheckRunDetailsPanel": {
           "00e1c1658a": "مكتمل",
@@ -23777,7 +23775,6 @@
       "copiedElements_other": "تم نسخ {{count}} عنصر",
       "copiedElements_two": "تم نسخ عنصرين ({{count}})",
       "copiedElements_zero": "تم نسخ {{count}} عنصر",
-      "copyFailed": "تعذر النسخ",
       "cutElements_few": "قص {{count}} عناصر",
       "cutElements_many": "قص {{count}} عنصرًا",
       "cutElements_one": "تم القص",
