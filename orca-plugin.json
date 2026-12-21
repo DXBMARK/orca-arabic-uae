@@ -4,7 +4,7 @@
   "execution": "data",
   "id": "arabic-uae",
   "name": "Arabic (العربية)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Arabic interface translation for Orca by DXBMARK, for Arabic-speaking developers worldwide. Professional Modern Standard Arabic with UAE localization reference.",
   "license": "MIT",
   "engines": {
@@ -22,6 +22,20 @@
   "icon": "assets/icon.png",
   "cover": {
     "path": "assets/cover.jpg",
-    "alt": "Orca in Arabic | أوركا بالعربية. A green AR icon with the UAE flag, by DXBMARK."
-  }
+    "alt": "Orca in Arabic by DXBMARK, with the AR icon and UAE flag, and actual Arabic appearance and agent settings."
+  },
+  "screenshots": [
+    {
+      "path": "assets/screenshots/agents.jpg",
+      "alt": "Arabic AI agent settings with chat and terminal interaction modes"
+    },
+    {
+      "path": "assets/screenshots/orchestration.jpg",
+      "alt": "Arabic orchestration settings and agent coordination workflows"
+    },
+    {
+      "path": "assets/screenshots/appearance.jpg",
+      "alt": "Arabic selected in Orca appearance and language settings"
+    }
+  ]
 }
