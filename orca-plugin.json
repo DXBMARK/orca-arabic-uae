@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/v1.4.313/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "arabic-uae",
+  "name": "Arabic (العربية)",
+  "version": "0.1.0",
+  "description": "Arabic interface translation for Orca by DXBMARK, for Arabic-speaking developers worldwide. Professional Modern Standard Arabic with UAE localization reference.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.313"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "ar",
+        "displayName": "العربية",
+        "path": "locales/ar-AE.json"
+      }
+    ]
+  }
+}
