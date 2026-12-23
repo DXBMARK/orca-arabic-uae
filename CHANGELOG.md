@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.1.4
+
+- Removed `settings.mcpServers.status.notChecked` ("Not checked yet"). Orca now protects MCP server status text, so it ignored this translation and the directory listed the pack with a note for the author. Orca already showed its own text there, so nothing visible changes.
+- Added all 196 new eligible source keys from Orca 1.4.321 and main af773fb (119 also needed for 1.4.321): sidebar sections, the settings file, phone removal, live agent status hooks, chat drafts, pane moves, Copilot CLI cached usage, Azure DevOps Server and the Threads view.
+- Added 18 Arabic plural variants across 3 new message families (587 families in total).
+- Updated 29 existing strings whose English source changed, including the move from "devices" to "phones" in mobile pairing.
+- Terms follow Orca's locale glossaries and the pack's existing vocabulary. Product names, commands, environment variables and labels from other products' interfaces stay as written.
+- 28,835 non-empty catalogue entries, with 100% eligible key presence against Orca 1.4.321 (26,244/26,244) and main af773fb (26,310/26,310). Zero protected strings, checked with Orca's own protected-copy rules.
+- No manifest, access or minimum version changes.
+- حذف نص حالة خادم MCP «لم يتم التحقق بعد» لأن Orca أصبح يحميه. إضافة 196 مفتاحاً جديداً و18 صيغة جمع، وتحديث 29 نصاً تغيّر مصدرها. مجموع المدخلات 28,835 وتغطية المفاتيح المتاحة 100% في Orca 1.4.321 وفرع التطوير.
+
 ## v0.1.3
 
 - Added all 437 missing eligible desktop source keys from the audited main snapshot (358 also needed for Orca 1.4.316).

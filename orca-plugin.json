@@ -4,7 +4,7 @@
   "execution": "data",
   "id": "arabic-uae",
   "name": "Arabic (العربية)",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Arabic interface translation for Orca by DXBMARK, for Arabic-speaking developers worldwide. Professional Modern Standard Arabic with UAE localization reference.",
   "license": "MIT",
   "engines": {

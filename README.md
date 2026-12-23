@@ -10,7 +10,7 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 |---|---|
 | Language in Orca | العربية / Arabic |
 | Locale | `ar` (catalogue: `ar-AE.json`) |
-| Version | v0.1.3 |
+| Version | v0.1.4 |
 | Minimum Orca version | 1.4.313 |
 | Access | Content only, no executable code |
 | Licence | MIT |
@@ -19,25 +19,25 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 
 - Arabic interface strings for the supported Orca translation catalogue, including AI agents, bots, workspace settings, Git, SSH, chat and orchestration.
 - Developer-focused terminology, with GitHub pull requests distinguished from GitLab merge requests.
-- Arabic plural forms for 584 message families, with technical identifiers and placeholders preserved.
+- Arabic plural forms for 587 message families, with technical identifiers and placeholders preserved.
 - No executable code, network requests, telemetry or additional permissions.
 
-The catalogue targets Orca 1.4.316 and the upstream main snapshot dated 21 December 2026. The minimum version remains 1.4.313. Orca-protected strings remain controlled by the host. Orca also controls layout, font selection and bidirectional rendering.
+The catalogue targets Orca 1.4.321 and the upstream main snapshot dated 23 December 2026. The minimum version remains 1.4.313. Orca-protected strings remain controlled by the host. Orca also controls layout, font selection and bidirectional rendering.
 
 ## Verified catalogue coverage
 
-| Metric | Orca 1.4.316 stable | Upstream main (60a88cfe) |
+| Metric | Orca 1.4.321 stable | Upstream main (af773fb) |
 |---|---:|---:|
-| English source keys | 29,039 | 29,111 |
-| Protected keys | 2,910 | 2,911 |
-| Eligible keys | 26,129 | 26,200 |
-| Eligible keys present | 26,129 | 26,200 |
+| English source keys | 29,163 | 29,231 |
+| Protected keys | 2,919 | 2,921 |
+| Eligible keys | 26,244 | 26,310 |
+| Eligible keys present | 26,244 | 26,310 |
 | Eligible key coverage | 100% | 100% |
 | Protected keys included | 0 | 0 |
 
-The v0.1.3 pack contains **28,628 non-empty entries**, including 437 added source keys and 96 additional Arabic plural variants (24 new families, 584 total families). We updated 19 existing strings for source changes. Previously included legacy keys remain for backwards compatibility. These counts measure key presence, not word count, linguistic perfection or every visible surface. Commands, product names and identifiers can remain unchanged. Full RTL visual acceptance remains an upstream layout and device-level test responsibility.
+The v0.1.4 pack contains **28,835 non-empty entries**. v0.1.4 removes one MCP status string that Orca now protects, adds 196 new source keys and 18 Arabic plural variants (3 new families, 587 in total), and updates 29 strings whose English source changed. v0.1.3 added 437 source keys and 96 additional Arabic plural variants (24 new families), and we updated 19 existing strings for source changes. Previously included legacy keys remain for backwards compatibility. These counts measure key presence, not word count, linguistic perfection or every visible surface. Commands, product names and identifiers can remain unchanged. Full RTL visual acceptance remains an upstream layout and device-level test responsibility.
 
-[Stable English catalogue](https://github.com/stablyai/orca/blob/v1.4.316/src/renderer/src/i18n/locales/en.json) · [Development snapshot](https://github.com/stablyai/orca/tree/60a88cfe88fa86f199502d124cac145da1f74966) · [Orca policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md)
+[Stable English catalogue](https://github.com/stablyai/orca/blob/v1.4.321/src/renderer/src/i18n/locales/en.json) · [Development snapshot](https://github.com/stablyai/orca/tree/af773fb1922e40291006a993447eb31a6ed90e73) · [Orca policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md)
 
 ## Supported desktop platforms
 
