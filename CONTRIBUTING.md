@@ -4,7 +4,7 @@ DXBMARK LLC welcomes developers, translators and testers. Help improve Arabic fo
 
 [DXBMARK LLC](https://dxbmark.com) · [info@dxbmark.com](mailto:info@dxbmark.com)
 
-The v0.1.4 pack has 28,627 non-empty entries and 100% eligible-key presence against Orca 1.4.316 and the audited main snapshot. See [coverage and platform evidence](README.md#verified-catalogue-coverage).
+The v0.1.4 pack has 28,835 non-empty entries and 100% eligible-key presence against Orca 1.4.321 and the audited main snapshot. See [coverage and platform evidence](README.md#verified-catalogue-coverage).
 
 ## Where to contribute
 
