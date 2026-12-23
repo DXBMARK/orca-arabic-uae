@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.4
+
+- Removed `settings.mcpServers.status.notChecked` ("Not checked yet"). Orca now protects MCP server status text, so it ignored this translation and the directory listed the pack with a note for the author. Orca already showed its own text there, so nothing visible changes.
+- 28,627 non-empty catalogue entries. Zero protected strings against Orca main 1235a6c, checked with Orca's own protected-copy rules.
+- No other catalogue, manifest or access changes.
+- حذف نص حالة خادم MCP «لم يتم التحقق بعد» لأن Orca أصبح يحميه ويعرض نصه الخاص مكانه. لا تغيير ظاهر في الواجهة.
+
 ## v0.1.3
 
 - Added all 437 missing eligible desktop source keys from the audited main snapshot (358 also needed for Orca 1.4.316).

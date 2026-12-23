@@ -10,7 +10,7 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 |---|---|
 | Language in Orca | العربية / Arabic |
 | Locale | `ar` (catalogue: `ar-AE.json`) |
-| Version | v0.1.3 |
+| Version | v0.1.4 |
 | Minimum Orca version | 1.4.313 |
 | Access | Content only, no executable code |
 | Licence | MIT |
@@ -35,7 +35,7 @@ The catalogue targets Orca 1.4.316 and the upstream main snapshot dated 21 Decem
 | Eligible key coverage | 100% | 100% |
 | Protected keys included | 0 | 0 |
 
-The v0.1.3 pack contains **28,628 non-empty entries**, including 437 added source keys and 96 additional Arabic plural variants (24 new families, 584 total families). We updated 19 existing strings for source changes. Previously included legacy keys remain for backwards compatibility. These counts measure key presence, not word count, linguistic perfection or every visible surface. Commands, product names and identifiers can remain unchanged. Full RTL visual acceptance remains an upstream layout and device-level test responsibility.
+The v0.1.4 pack contains **28,627 non-empty entries**. v0.1.4 removes one MCP status string that Orca now protects. v0.1.3 added 437 source keys and 96 additional Arabic plural variants (24 new families, 584 total families), and we updated 19 existing strings for source changes. Previously included legacy keys remain for backwards compatibility. These counts measure key presence, not word count, linguistic perfection or every visible surface. Commands, product names and identifiers can remain unchanged. Full RTL visual acceptance remains an upstream layout and device-level test responsibility.
 
 [Stable English catalogue](https://github.com/stablyai/orca/blob/v1.4.316/src/renderer/src/i18n/locales/en.json) · [Development snapshot](https://github.com/stablyai/orca/tree/60a88cfe88fa86f199502d124cac145da1f74966) · [Orca policy](https://github.com/stablyai/orca/blob/main/docs/reference/plugin-listing-policy.md)
 
