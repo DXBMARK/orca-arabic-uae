@@ -18,7 +18,7 @@ A community-maintained Arabic language pack by **DXBMARK LLC**, for Arabic-speak
 ## What's included
 
 - Arabic interface strings for the supported Orca translation catalogue, including AI agents, bots, workspace settings, Git, SSH, chat and orchestration.
-- Developer-focused terminology, with GitHub pull requests distinguished from GitLab merge requests.
+- Developer-focused terminology, with GitHub pull requests distinguished from GitLab merge requests. Abbreviations such as PR, MR and CLI stay in Latin script, as in all of Orca's built-in languages.
 - Arabic plural forms for 587 message families, with technical identifiers and placeholders preserved.
 - No executable code, network requests, telemetry or additional permissions.
 

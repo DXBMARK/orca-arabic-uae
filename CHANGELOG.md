@@ -10,10 +10,11 @@
 - Added 70 more eligible source keys from Orca main 7c9d670 and updated 4 strings whose English source changed there.
 - Brand and product names now follow Orca's own convention, checked against all of Orca's built-in languages and its never-translate list: Google (6 strings), Android, Mac, Unicode, Hermes, Hermes Agent, Goose, Freebuff, Claude Agent Teams and Google Agent Platform are written as in English, and the sample name Jordan Lee stays in Latin script. Search keywords keep their Arabic forms because Orca always matches the English keyword as well.
 - The language list shows English and Türkçe by their own names, like every other language in the list.
+- Abbreviations PR, MR and CLI are written in Latin script in 274 strings, as in all ten of Orca's built-in languages and its locale guides. The full terms pull request and merge request stay translated.
 - Terms follow Orca's locale glossaries and the pack's existing vocabulary. Product names, commands, environment variables and labels from other products' interfaces stay as written.
 - 28,901 non-empty catalogue entries, with 100% eligible key presence against Orca main 7c9d670 (26,369/26,369) and 26,240/26,244 against Orca 1.4.321. Zero protected strings, checked with Orca's own protected-copy rules. Orca's strict parser and authoring check pass against 1.4.321, af773fb, 7a9f87d and 7c9d670.
 - No manifest, access or minimum version changes.
-- حذف خمسة نصوص أصبح Orca يحميها، وإضافة 266 مفتاحاً جديداً و18 صيغة جمع، وتحديث 33 نصاً تغيّر مصدرها. كتابة أسماء المنتجات والعلامات التجارية كما يكتبها Orca، وعرض اللغات بأسمائها الأصلية. مجموع المدخلات 28,901 وتغطية المفاتيح المتاحة 100% في أحدث فرع تطوير.
+- حذف خمسة نصوص أصبح Orca يحميها، وإضافة 266 مفتاحاً جديداً و18 صيغة جمع، وتحديث 33 نصاً تغيّر مصدرها. كتابة أسماء المنتجات والعلامات التجارية كما يكتبها Orca، وعرض اللغات بأسمائها الأصلية، وكتابة الاختصارات PR وMR وCLI بالحروف اللاتينية كما في لغات Orca المدمجة. مجموع المدخلات 28,901 وتغطية المفاتيح المتاحة 100% في أحدث فرع تطوير.
 
 ## v0.1.3
 
